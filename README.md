@@ -30,7 +30,7 @@ Python, Pandas, NumPy, Scikit-learn, Matplotlib, Jupyter Notebook
 |---|---|---|---|---|---|
 | Logistic Regression | 0.72 | 0.41 | 0.63 | 0.50 | 0.725 |
 | Random Forest | 0.80 | 0.54 | 0.48 | 0.51 | 0.761 |
-| Gradient Boosting | 0.76 | 0.46 | 0.63 | 0.53 | 0.779 |
+| HistGradientBoostingClassifier | 0.76 | 0.46 | 0.63 | 0.53 | 0.779 |
 
 Random Forest has the best accuracy, but it catches only 48% of the defaulters. For a bank, missing a defaulter is more 
 costly than a false alarm, so I chose Gradient Boosting (best ROC-AUC and 63% Recall).
